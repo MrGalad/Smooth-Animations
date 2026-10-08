@@ -1,0 +1,37 @@
+name: flight
+blockVanilla: true
+
+# All ops are additive and scaled by d0 (blend weight 0→1), so this script
+# composes cleanly with any overlapping animation during a crossfade.
+
+# Body pitches ~horizontal into flight position
+body.rotX += 87.5 * d0
+
+# Head compensates — stays at 65° rather than following the full body pitch
+head.rotX += 12.5 * d0
+
+# Arms swept back and slightly outward
+left_arm.rotX  += 96.6 * d0
+left_arm.rotY  -= 1.0369 * d0
+left_arm.rotZ  += 26 * d0
+left_arm.posY  -= 2 * d0
+left_arm.posZ  += 2 * d0
+
+right_arm.rotX += 96.6 * d0
+right_arm.rotY -= 4.3278 * d0
+right_arm.rotZ -= 26 * d0
+right_arm.posY -= 2 * d0
+right_arm.posZ += 2 * d0
+
+# Legs trail behind, slightly beyond body pitch
+left_leg.rotX  += 91.9 * d0
+left_leg.rotY  += 2.9 * d0
+left_leg.rotZ  -= 12.3959 * d0
+left_leg.posY  -= 11.5 * d0
+left_leg.posZ  += 12 * d0
+
+right_leg.rotX += 91.9 * d0
+right_leg.rotY -= 2.9 * d0
+right_leg.rotZ += 12.3959 * d0
+right_leg.posY -= 11.5 * d0
+right_leg.posZ += 12 * d0

@@ -1,0 +1,84 @@
+name: hakari_pose
+blockVanilla: true
+firstPerson: true
+loop: false
+duration: 5
+returnTicks: 10
+
+
+time: 0.5
+# head
+head.rotX += 25
+head.posX -= 0.25
+head.posY += 1.4
+head.posZ += 0.1
+# body
+body.rotX += 12.962
+body.rotY += 11.2769
+body.rotZ += 2.3153
+body.posY += 1.9
+# leftArm
+left_arm.rotX -= 40.2239
+left_arm.rotY -= 4.2731
+left_arm.rotZ += 17.9201
+left_arm.posY += 2.1
+left_arm.posZ -= 2.25
+# rightArm
+right_arm.rotX -= 62.9187
+right_arm.rotY -= 14.6395
+right_arm.rotZ += 11.6105
+right_arm.posX -= 0.45
+right_arm.posY += 2.25
+right_arm.posZ -= 1.05
+# leftLeg
+left_leg.rotX += 44.0661
+left_leg.rotY -= 2.1674
+left_leg.rotZ -= 25.8729
+left_leg.posX += 0.25
+left_leg.posY += 1.8
+left_leg.posZ -= 3.95
+# rightLeg
+right_leg.rotX += 1.5112
+right_leg.rotY += 24.1022
+right_leg.rotZ += 3.2578
+right_leg.posX -= 1
+right_leg.posY -= 0.2
+right_leg.posZ += 0.5
+
+time: 1
+# head
+head.rotX += 50
+head.posX -= 0.5
+head.posY += 2.8
+head.posZ += 0.2
+# body
+body.rotX += 25.9239
+body.rotY += 22.5538
+body.rotZ += 4.6306
+body.posY += 3.8
+# leftArm
+left_arm.rotX -= 24
+left_arm.rotZ += 77
+left_arm.posY += 4.2
+left_arm.posZ -= 4.5
+# rightArm
+right_arm.rotX -= 125.8373
+right_arm.rotY -= 29.279
+right_arm.rotZ += 23.221
+right_arm.posX -= 0.9
+right_arm.posY += 4.5
+right_arm.posZ -= 2.1
+# leftLeg
+left_leg.rotX += 48.7179
+left_leg.rotY += 26.0379
+left_leg.rotZ -= 1.5662
+left_leg.posX += 0.5
+left_leg.posY += 2.4
+left_leg.posZ -= 3.3
+# rightLeg
+right_leg.rotX += 3.0223
+right_leg.rotY += 48.2044
+right_leg.rotZ += 6.5155
+right_leg.posX -= 2
+right_leg.posY -= 0.4
+right_leg.posZ += 1

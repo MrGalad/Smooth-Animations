@@ -1,0 +1,38 @@
+name: dismantle
+blockVanilla: true
+firstPerson: true
+loop: false
+duration: 0.75
+
+time: 0.25
+# body
+body.rotY += 10
+# leftArm
+left_arm.rotX -= 1.6235
+left_arm.rotY += 25.93
+left_arm.rotZ -= 5.4924
+left_arm.posY += 0.2
+left_arm.posZ -= 0.9
+# rightArm
+right_arm.rotX += 29.3559
+right_arm.rotY += 7.3481
+right_arm.rotZ += 44.0641
+right_arm.posY += 1.2
+right_arm.posZ += 1
+
+time: 0.5
+# body
+body.rotY -= 12
+# leftArm
+left_arm.rotX += 6.495
+left_arm.rotY -= 14.0567
+left_arm.rotZ -= 4.4168
+left_arm.posY += 0.2
+left_arm.posZ += 0.8
+# rightArm
+right_arm.rotX -= 143.7699
+right_arm.rotY -= 12.3603
+right_arm.rotZ += 78.2885
+right_arm.posX -= 1.7
+right_arm.posY += 2.9
+right_arm.posZ -= 1.6

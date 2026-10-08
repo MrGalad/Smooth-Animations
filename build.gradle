@@ -1,0 +1,65 @@
+plugins {
+    id 'java-library'
+    id 'eclipse'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.140'
+}
+
+version = '1.0.0'
+group = 'com.galad.smoothanimations'
+
+base {
+    archivesName = 'smoothanimations'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.10.64'
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'smoothanimations'
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        smoothanimations {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+tasks.withType(ProcessResources).configureEach {
+    var replaceProperties = [
+        minecraft_version       : '1.21.10',
+        minecraft_version_range : '[1.21.10]',
+        neo_version             : '21.10.64',
+        neo_version_range       : '[21.10.64,)',
+        mod_id                  : 'smoothanimations',
+        mod_name                : 'Smooth Animations',
+        mod_license             : 'GPLv3',
+        mod_version             : project.version,
+        mod_authors             : 'Galad',
+        mod_description         : 'Player Animation Library for NeoForge 1.21.10.'
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/neoforge.mods.toml']) {
+        expand replaceProperties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

@@ -1,0 +1,116 @@
+name: hoverself
+blockVanilla: true
+firstPerson: true
+loop: true
+layer: locomotion
+priority: 20
+behavior: replace
+mask: left_arm,right_arm,left_leg,right_leg
+wsStrafe: 1
+adStrafe: 1
+
+
+time: 0
+# leftArm
+left_arm.rotX -= 2.2465
+left_arm.rotY -= 19.3668
+left_arm.rotZ -= 12.2355
+left_arm.posX += 0.2
+left_arm.posY += 0.3
+# rightArm
+right_arm.rotX -= 2.2465
+right_arm.rotY += 19.3668
+right_arm.rotZ += 12.2355
+right_arm.posX -= 0.2
+right_arm.posY += 0.3
+# leftLeg
+left_leg.rotX += 14.4574
+left_leg.rotY -= 9.4532
+left_leg.rotZ += 2.7519
+left_leg.posX += 0.8
+left_leg.posY -= 1.6
+left_leg.posZ -= 3.9
+# rightLeg
+right_leg.rotX += 9.4325
+right_leg.rotY += 21.8779
+right_leg.rotZ += 2.3834
+
+time: 1.5
+# Head and torso stay anchored to the shared procedural flight wobble.
+# Do not keyframe their positions here; that conflicts with the whole-body layer.
+# leftArm
+left_arm.rotX -= 5.3573
+left_arm.rotY -= 18.7684
+left_arm.rotZ -= 2.733
+left_arm.posX += 0.2
+left_arm.posY -= 0.8
+# rightArm
+right_arm.rotX -= 5.3573
+right_arm.rotY += 18.7684
+right_arm.rotZ += 2.733
+right_arm.posX -= 0.2
+right_arm.posY -= 0.8
+# leftLeg
+left_leg.rotX += 19.6167
+left_leg.rotY -= 14.1491
+left_leg.rotZ -= 2.1402
+left_leg.posX += 0.8
+left_leg.posY -= 3.2
+left_leg.posZ -= 3.9
+# rightLeg
+right_leg.rotX += 0.8215
+right_leg.rotY += 21.9914
+right_leg.rotZ -= 1.9271
+right_leg.posY -= 0.9
+
+time: 1.51
+# Head and torso remain on the shared pivot.
+# leftArm
+left_arm.rotX -= 5.3366
+left_arm.rotY -= 18.7724
+left_arm.rotZ -= 2.7964
+left_arm.posX += 0.2
+left_arm.posY -= 0.7927
+# rightArm
+right_arm.rotX -= 5.3366
+right_arm.rotY += 18.7724
+right_arm.rotZ += 2.7964
+right_arm.posX -= 0.2
+right_arm.posY -= 0.7927
+# leftLeg
+left_leg.rotX += 19.5823
+left_leg.rotY -= 14.1178
+left_leg.rotZ -= 2.1076
+left_leg.posX += 0.8
+left_leg.posY -= 3.1893
+left_leg.posZ -= 3.9
+# rightLeg
+right_leg.rotX += 0.8789
+right_leg.rotY += 21.9906
+right_leg.rotZ -= 1.8984
+right_leg.posY -= 0.894
+
+time: 3
+# leftArm
+left_arm.rotX -= 2.2465
+left_arm.rotY -= 19.3668
+left_arm.rotZ -= 12.2355
+left_arm.posX += 0.2
+left_arm.posY += 0.3
+# rightArm
+right_arm.rotX -= 2.2465
+right_arm.rotY += 19.3668
+right_arm.rotZ += 12.2355
+right_arm.posX -= 0.2
+right_arm.posY += 0.3
+# leftLeg
+left_leg.rotX += 14.4574
+left_leg.rotY -= 9.4532
+left_leg.rotZ += 2.7519
+left_leg.posX += 0.8
+left_leg.posY -= 1.6
+left_leg.posZ -= 3.9
+# rightLeg
+right_leg.rotX += 9.4325
+right_leg.rotY += 21.8779
+right_leg.rotZ += 2.3834

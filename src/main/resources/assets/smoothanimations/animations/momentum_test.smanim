@@ -1,0 +1,28 @@
+# FSK-style momentum test for Smooth Animations.
+# Play this while moving, strafing, rotating, and then releasing movement.
+# The d5-d8 values are supplied every render frame by the runtime.
+name: momentum_test
+blockVanilla: false
+loop: true
+layer: upper_body
+duration: 10
+priority: 30
+behavior: replace
+mask: body,left_arm,right_arm
+
+# d5 = strafe acceleration / settling impulse
+# d6 = forward acceleration / settling impulse
+# d7 = rotational follow-through
+# d8 = forward movement momentum
+
+body.rotZ += d5 * 7
+body.rotX += d6 * 5 + d8 * 18
+body.rotY += d7 * 2
+
+left_arm.rotX += d6 * 12 + d8 * 22
+left_arm.rotY += d5 * 8
+left_arm.rotZ += d5 * 10 + d7 * 3
+
+right_arm.rotX += d6 * 12 + d8 * 22
+right_arm.rotY += d5 * 8
+right_arm.rotZ -= d5 * 10 + d7 * 3

@@ -1,0 +1,27 @@
+modLoader   = "javafml"
+loaderVersion = "[2,)"
+license     = "MIT"
+
+[[mods]]
+    modId       = "smoothanimations"
+    version     = "${mod_version}"
+    displayName = "${mod_name}"
+    description = '''${mod_description}'''
+    authors     = "${mod_authors}"
+
+[[dependencies.smoothanimations]]
+    modId        = "neoforge"
+    type         = "required"
+    versionRange = "${neo_version_range}"
+    ordering     = "NONE"
+    side         = "BOTH"
+
+[[dependencies.smoothanimations]]
+    modId        = "minecraft"
+    type         = "required"
+    versionRange = "${minecraft_version_range}"
+    ordering     = "NONE"
+    side         = "BOTH"
+
+[[mixins]]
+    config = "mixins.smoothanimations.json"

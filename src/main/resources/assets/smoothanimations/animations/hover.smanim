@@ -1,0 +1,148 @@
+# Silky-smooth hover animation.
+# Enter eases from the vanilla pose into the hover pose over 0.8 seconds.
+# Hover then loops through a gentle 3-second body/limb motion cycle.
+name: hover
+blockVanilla: false
+layer: full_body
+priority: 20
+behavior: replace
+mask: head,body,left_arm,right_arm,left_leg,right_leg
+
+phase: enter
+loop: false
+duration: 0.8
+
+time: 0
+head.posY += 0
+body.rotY += 0
+left_arm.rotX += 0
+left_arm.rotY += 0
+left_arm.rotZ += 0
+left_arm.posX += 0
+left_arm.posY += 0
+left_arm.posZ += 0
+right_arm.rotX += 0
+right_arm.rotY += 0
+right_arm.rotZ += 0
+right_arm.posY += 0
+right_arm.posZ += 0
+left_leg.rotX += 0
+left_leg.rotY += 0
+left_leg.rotZ += 0
+left_leg.posX += 0
+left_leg.posY += 0
+left_leg.posZ += 0
+right_leg.rotX += 0
+right_leg.rotY += 0
+right_leg.rotZ += 0
+right_leg.posX += 0
+right_leg.posY += 0
+right_leg.posZ += 0
+
+time: 0.8
+head.posY += 0
+body.rotY += 28
+left_arm.rotX -= 36.1737
+left_arm.rotY -= 41.8477
+left_arm.rotZ += 30.0174
+left_arm.posX += 0.9
+left_arm.posZ -= 3.5
+right_arm.rotX -= 137.3704
+right_arm.rotY -= 4.8292
+right_arm.rotZ += 8.767
+right_arm.posY += 7.2
+right_arm.posZ += 1.8
+left_leg.rotX += 6.8574
+left_leg.rotY += 20.0219
+left_leg.rotZ -= 0.3889
+left_leg.posX -= 0.3777
+left_leg.posY -= 0.1985
+left_leg.posZ -= 1.7661
+right_leg.rotX += 4.17
+right_leg.rotY += 27.9873
+right_leg.rotZ += 0.3946
+right_leg.posX += 0.3462
+right_leg.posY -= 0.1995
+right_leg.posZ += 0.8156
+
+phase: hover_cycle
+loop: true
+duration: 3
+
+time: 0
+head.posY += 0
+body.rotY += 28
+left_arm.rotX -= 36.1737
+left_arm.rotY -= 41.8477
+left_arm.rotZ += 30.0174
+left_arm.posX += 0.9
+left_arm.posZ -= 3.5
+right_arm.rotX -= 137.3704
+right_arm.rotY -= 4.8292
+right_arm.rotZ += 8.767
+right_arm.posY += 7.2
+right_arm.posZ += 1.8
+left_leg.rotX += 6.8574
+left_leg.rotY += 20.0219
+left_leg.rotZ -= 0.3889
+left_leg.posX -= 0.3777
+left_leg.posY -= 0.1985
+left_leg.posZ -= 1.7661
+right_leg.rotX += 4.17
+right_leg.rotY += 27.9873
+right_leg.rotZ += 0.3946
+right_leg.posX += 0.3462
+right_leg.posY -= 0.1995
+right_leg.posZ += 0.8156
+
+time: 1.5
+head.posY += 0
+body.rotY += 28
+body.posY += 0
+left_arm.rotX -= 38.2585
+left_arm.rotY -= 35.0359
+left_arm.rotZ += 33.0278
+left_arm.posX += 0.9
+left_arm.posY -= 1
+left_arm.posZ -= 3.5
+right_arm.rotX -= 139.1566
+right_arm.rotY -= 14.521
+right_arm.rotZ += 1.5797
+right_arm.posY += 6.2
+right_arm.posZ += 1.8
+left_leg.rotX += 13
+left_leg.rotY += 23
+left_leg.posX -= 0.3777
+left_leg.posY -= 1.6485
+left_leg.posZ -= 2.8661
+right_leg.rotX += 9
+right_leg.rotY += 23
+right_leg.posX += 0.3462
+right_leg.posY -= 0.9495
+right_leg.posZ += 0.8156
+
+time: 3
+head.posY += 0
+body.rotY += 28
+left_arm.rotX -= 36.1737
+left_arm.rotY -= 41.8477
+left_arm.rotZ += 30.0174
+left_arm.posX += 0.9
+left_arm.posZ -= 3.5
+right_arm.rotX -= 137.3704
+right_arm.rotY -= 4.8292
+right_arm.rotZ += 8.767
+right_arm.posY += 7.2
+right_arm.posZ += 1.8
+left_leg.rotX += 6.8573
+left_leg.rotY += 20.0219
+left_leg.rotZ -= 0.3889
+left_leg.posX -= 0.3777
+left_leg.posY -= 0.1985
+left_leg.posZ -= 1.7661
+right_leg.rotX += 4.17
+right_leg.rotY += 27.9873
+right_leg.rotZ += 0.3945
+right_leg.posX += 0.3462
+right_leg.posY -= 0.1995
+right_leg.posZ += 0.8156

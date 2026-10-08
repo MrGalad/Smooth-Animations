@@ -1,0 +1,14 @@
+name: reversal_red
+blockVanilla: true
+firstPerson: true
+loop: false
+duration: 0.5
+
+time: 0.5
+# rightArm
+right_arm.rotX -= 154.724
+right_arm.rotY -= 13.2918
+right_arm.rotZ += 36.6995
+right_arm.posX += 1
+right_arm.posY += 7
+right_arm.posZ -= 3.4

@@ -1,0 +1,62 @@
+name: yuta
+blockVanilla: true
+firstPerson: true
+loop: false
+duration: 4
+returnTicks: 20
+
+
+time: 0.5
+# body
+body.rotY -= 12
+# leftArm
+left_arm.rotX -= 61.9303
+left_arm.rotY += 14.0589
+left_arm.rotZ += 16.6037
+left_arm.posY += 2.35
+left_arm.posZ += 0.5
+# rightArm
+right_arm.rotX -= 55.8558
+right_arm.rotY -= 10.3395
+right_arm.rotZ -= 32.0703
+right_arm.posY += 1.05
+right_arm.posZ -= 1.65
+# leftLeg
+left_leg.rotX += 7.7739
+left_leg.rotY -= 23.5406
+left_leg.rotZ += 4.4041
+left_leg.posX -= 0.05
+left_leg.posY -= 1.1
+left_leg.posZ -= 0.95
+# rightLeg
+right_leg.rotX -= 0.2101
+right_leg.rotY -= 2.9926
+right_leg.rotZ += 0.011
+right_leg.posZ -= 0.6
+
+time: 1
+# body
+body.rotY -= 24
+# leftArm
+left_arm.rotX -= 119.757
+left_arm.rotY += 49.1106
+left_arm.rotZ += 45.5567
+left_arm.posY += 4.7
+left_arm.posZ += 1
+# rightArm
+right_arm.rotX -= 73.7115
+right_arm.rotY -= 20.6791
+right_arm.rotZ -= 64.1407
+right_arm.posY += 2.1
+right_arm.posZ -= 3.3
+# leftLeg
+left_leg.rotX += 1.8539
+left_leg.rotY -= 47.1021
+left_leg.rotZ += 2.9317
+left_leg.posX -= 0.1
+left_leg.posZ += 1.3
+# rightLeg
+right_leg.rotX -= 0.4201
+right_leg.rotY -= 5.9853
+right_leg.rotZ += 0.022
+right_leg.posZ -= 1.2

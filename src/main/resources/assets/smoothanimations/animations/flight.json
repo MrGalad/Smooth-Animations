@@ -1,0 +1,41 @@
+{
+  "name": "flight",
+  "duration": 20,
+  "loop": false,
+  "keyframes": [
+    { "time":  0, "bone": "head",      "position": [0, 0,    0], "rotation": [  0,    0,     0], "scale": [1, 1, 1] },
+    { "time":  5, "bone": "head",      "position": [0, 0,    0], "rotation": [-10,    0,     0], "scale": [1, 1, 1] },
+    { "time": 10, "bone": "head",      "position": [0, 0,    0], "rotation": [  0,    0,     0], "scale": [1, 1, 1] },
+    { "time": 15, "bone": "head",      "position": [0, 0,    0], "rotation": [ 10,    0,     0], "scale": [1, 1, 1] },
+
+
+    { "time":  0, "bone": "body",      "position": [0,  0,   0], "rotation": [  0,    0,     0], "scale": [1, 1, 1] },
+    { "time":  5, "bone": "body",      "position": [0, -0.8, 0], "rotation": [0.25,   1, -0.25], "scale": [1, 1, 1] },
+    { "time": 10, "bone": "body",      "position": [0,  0,   0], "rotation": [  0,    0,     0], "scale": [1, 1, 1] },
+    { "time": 15, "bone": "body",      "position": [0,  0.8, 0], "rotation": [0.25,   1, -0.25], "scale": [1, 1, 1] },
+
+    { "time":  0, "bone": "right_arm", "position": [0, 0, 0], "rotation": [   0,   0,   0], "scale": [1, 1, 1] },
+    { "time":  5, "bone": "right_arm", "position": [0, 0, 0], "rotation": [ 8.2,  18,  12], "scale": [1, 1, 1] },
+    { "time": 10, "bone": "right_arm", "position": [0, 0, 0], "rotation": [   0,   0,   0], "scale": [1, 1, 1] },
+    { "time": 15, "bone": "right_arm", "position": [0, 0, 0], "rotation": [-7.8, -18, -12], "scale": [1, 1, 1] },
+    { "time": 20, "bone": "right_arm", "position": [0, 0, 0], "rotation": [   0,   0,   0], "scale": [1, 1, 1] },
+
+    { "time":  0, "bone": "left_arm",  "position": [0, 0, 0], "rotation": [   0,    0,   0], "scale": [1, 1, 1] },
+    { "time":  5, "bone": "left_arm",  "position": [0, 0, 0], "rotation": [ 8.2,  -18, -12], "scale": [1, 1, 1] },
+    { "time": 10, "bone": "left_arm",  "position": [0, 0, 0], "rotation": [   0,    0,   0], "scale": [1, 1, 1] },
+    { "time": 15, "bone": "left_arm",  "position": [0, 0, 0], "rotation": [-7.8,   18,  12], "scale": [1, 1, 1] },
+    { "time": 20, "bone": "left_arm",  "position": [0, 0, 0], "rotation": [   0,    0,   0], "scale": [1, 1, 1] },
+
+    { "time":  0, "bone": "right_leg", "position": [0, 0, 0], "rotation": [     0,  0,  0], "scale": [1, 1, 1] },
+    { "time":  5, "bone": "right_leg", "position": [0, 0, 0], "rotation": [ 15.12,  2,  3], "scale": [1, 1, 1] },
+    { "time": 10, "bone": "right_leg", "position": [0, 0, 0], "rotation": [     0,  0,  0], "scale": [1, 1, 1] },
+    { "time": 15, "bone": "right_leg", "position": [0, 0, 0], "rotation": [-14.88, -2, -3], "scale": [1, 1, 1] },
+    { "time": 20, "bone": "right_leg", "position": [0, 0, 0], "rotation": [     0,  0,  0], "scale": [1, 1, 1] },
+
+    { "time":  0, "bone": "left_leg",  "position": [0, 0, 0], "rotation": [     0,  0,  0], "scale": [1, 1, 1] },
+    { "time":  5, "bone": "left_leg",  "position": [0, 0, 0], "rotation": [ 14.88, -2, -3], "scale": [1, 1, 1] },
+    { "time": 10, "bone": "left_leg",  "position": [0, 0, 0], "rotation": [     0,  0,  0], "scale": [1, 1, 1] },
+    { "time": 15, "bone": "left_leg",  "position": [0, 0, 0], "rotation": [-15.12,  2,  3], "scale": [1, 1, 1] },
+    { "time": 20, "bone": "left_leg",  "position": [0, 0, 0], "rotation": [     0,  0,  0], "scale": [1, 1, 1] }
+  ]
+}

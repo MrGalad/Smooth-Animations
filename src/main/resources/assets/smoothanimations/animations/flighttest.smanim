@@ -1,0 +1,104 @@
+# Smooth flight test.
+# Phase 1 blends from the normal pose into flight over 0.8 seconds.
+# Phase 2 holds the final flight pose indefinitely.
+# Stop the animation explicitly to blend back to the vanilla pose.
+name: flighttest
+blockVanilla: true
+layer: locomotion
+priority: 20
+behavior: replace
+mask: head,body,left_arm,right_arm,left_leg,right_leg
+wsStrafe: 0
+adStrafe: 1
+
+phase: enter
+loop: false
+duration: 0.8
+
+time: 0
+head.rotX += 0
+head.posY += 0
+head.posZ += 0
+body.rotX += 0
+body.posY += 0
+body.posZ += 0
+left_arm.rotX += 0
+left_arm.rotY += 0
+left_arm.rotZ += 0
+left_arm.posY += 0
+left_arm.posZ += 0
+right_arm.rotX += 0
+right_arm.rotY += 0
+right_arm.rotZ += 0
+right_arm.posY += 0
+right_arm.posZ += 0
+left_leg.rotX += 0
+left_leg.rotY += 0
+left_leg.rotZ += 0
+left_leg.posY += 0
+left_leg.posZ += 0
+right_leg.rotX += 0
+right_leg.rotY += 0
+right_leg.rotZ += 0
+right_leg.posY += 0
+right_leg.posZ += 0
+
+time: 0.8
+head.rotX += 32.5
+head.posY += 6
+head.posZ -= 5.8
+body.rotX += 90
+body.posY += 6
+body.posZ -= 6
+left_arm.rotX += 88
+left_arm.rotY += 4.3
+left_arm.rotZ -= 16.5
+left_arm.posY += 4.2
+left_arm.posZ -= 4.5
+right_arm.rotX += 88
+right_arm.rotY -= 4.3
+right_arm.rotZ += 16.5
+right_arm.posY += 4.2
+right_arm.posZ -= 4.5
+left_leg.rotX += 94
+left_leg.rotY += 4.7
+left_leg.rotZ -= 10.7
+left_leg.posY -= 5.9
+left_leg.posZ += 5.4
+right_leg.rotX += 94
+right_leg.rotY -= 4.7
+right_leg.rotZ += 10.7
+right_leg.posY -= 5.9
+right_leg.posZ += 5.4
+
+phase: hold
+loop: true
+duration: 0
+
+time: 0
+head.rotX += 32.5
+head.posY += 6
+head.posZ -= 5.8
+body.rotX += 90
+body.posY += 6
+body.posZ -= 6
+left_arm.rotX += 88
+left_arm.rotY += 4.3
+left_arm.rotZ -= 16.5
+left_arm.posY += 4.2
+left_arm.posZ -= 4.5
+right_arm.rotX += 88
+right_arm.rotY -= 4.3
+right_arm.rotZ += 16.5
+right_arm.posY += 4.2
+right_arm.posZ -= 4.5
+left_leg.rotX += 94
+left_leg.rotY += 4.7
+left_leg.rotZ -= 10.7
+left_leg.posY -= 5.9
+left_leg.posZ += 5.4
+right_leg.rotX += 94
+right_leg.rotY -= 4.7
+right_leg.rotZ += 10.7
+right_leg.posY -= 5.9
+right_leg.posZ += 5.4
