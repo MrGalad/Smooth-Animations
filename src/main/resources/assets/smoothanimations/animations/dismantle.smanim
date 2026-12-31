@@ -2,9 +2,15 @@ name: dismantle
 blockVanilla: true
 firstPerson: true
 loop: false
-duration: 0.75
+duration: 0.5
+returnTicks: 5
+showLeftArm: false
+firstPersonOffsetX: 0
+firstPersonOffsetY: -2
+firstPersonOffsetZ: 6
+behavior: replace
 
-time: 0.25
+time: 0.1
 # body
 body.rotY += 10
 # leftArm
@@ -20,7 +26,7 @@ right_arm.rotZ += 44.0641
 right_arm.posY += 1.2
 right_arm.posZ += 1
 
-time: 0.5
+time: 0.3
 # body
 body.rotY -= 12
 # leftArm

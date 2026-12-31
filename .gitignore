@@ -3,3 +3,12 @@ build/*
 .idea
 bin
 .gradle
+src/main/resources/assets/smoothanimations/animations/clap_head.smanim
+src/main/resources/assets/smoothanimations/animations/cleave.smanim
+src/main/resources/assets/smoothanimations/animations/cobweb.smanim
+src/main/resources/assets/smoothanimations/animations/gojo_domain.smanim
+src/main/resources/assets/smoothanimations/animations/new_cobweb.smanim
+src/main/resources/assets/smoothanimations/animations/rct.smanim
+src/main/resources/assets/smoothanimations/animations/sukuna_domain.smanim
+src/main/resources/assets/smoothanimations/animations/clap_basic.smanim
+*.smanim

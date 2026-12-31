@@ -1,14 +1,11 @@
-# Smooth Animations .smanim runtime modifiers
-# layer controls bone ownership; priority breaks same-layer ties; behavior controls interruption; mask limits ownership.
-
 name: fuga
 blockVanilla: false
+firstPerson: true
 loop: false
-firstPerson:true
 returnTicks: 20
-duration: 10
-layer: first_person
-priority: 20
+duration: 20
+layer: full_body
+priority: 0
 behavior: replace
 wsStrafe: 0
 adStrafe: 0
