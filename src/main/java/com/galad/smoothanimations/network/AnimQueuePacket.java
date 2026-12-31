@@ -3,7 +3,7 @@ package com.galad.smoothanimations.network;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 
 import java.util.Optional;
 import java.util.UUID;
@@ -19,7 +19,7 @@ public record AnimQueuePacket(
 ) implements CustomPacketPayload {
 
     public static final Type<AnimQueuePacket> TYPE = new Type<>(
-            ResourceLocation.fromNamespaceAndPath("smoothanimations", "queue_anim")
+            Identifier.fromNamespaceAndPath("smoothanimations", "queue_anim")
     );
 
     public static final StreamCodec<FriendlyByteBuf, AnimQueuePacket> STREAM_CODEC =

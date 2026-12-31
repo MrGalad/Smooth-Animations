@@ -23,7 +23,7 @@ public final class AnimCommand {
     public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
         dispatcher.register(
                 Commands.literal("smoothanimations")
-                        .requires(src -> src.hasPermission(2))
+                        .requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
                         .then(Commands.literal("play")
                                 .then(Commands.literal("server")
                                         .then(buildPlayArgs(false)))

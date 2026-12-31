@@ -2,7 +2,7 @@ plugins {
     id 'java-library'
     id 'eclipse'
     id 'idea'
-    id 'net.neoforged.moddev' version '2.0.140'
+    id 'net.neoforged.moddev' version '2.0.152'
 }
 
 version = '1.0.0'
@@ -12,10 +12,10 @@ base {
     archivesName = 'smoothanimations'
 }
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 neoForge {
-    version = '21.10.64'
+    version = '26.1.2.130'
 
     runs {
         client {
@@ -43,16 +43,16 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 tasks.withType(ProcessResources).configureEach {
     var replaceProperties = [
-        minecraft_version       : '1.21.10',
-        minecraft_version_range : '[1.21.10]',
-        neo_version             : '21.10.64',
-        neo_version_range       : '[21.10.64,)',
-        mod_id                  : 'smoothanimations',
-        mod_name                : 'Smooth Animations',
-        mod_license             : 'GPLv3',
-        mod_version             : project.version,
-        mod_authors             : 'Galad',
-        mod_description         : 'Player Animation Library for NeoForge 1.21.10.'
+            minecraft_version       : '26.1.2',
+            minecraft_version_range : '[26.1.2]',
+            neo_version             : '26.1.2.130',
+            neo_version_range       : '[26.1.2.130,)',
+            mod_id                  : 'smoothanimations',
+            mod_name                : 'Smooth Animations',
+            mod_license             : 'GPLv3',
+            mod_version             : project.version,
+            mod_authors             : 'Galad',
+            mod_description         : 'Player Animation Library for NeoForge 26.1.2.'
     ]
     inputs.properties replaceProperties
     filesMatching(['META-INF/neoforge.mods.toml']) {

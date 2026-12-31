@@ -1,7 +1,7 @@
 package com.galad.smoothanimations.smanim;
 
 import com.galad.smoothanimations.SmoothAnimations;
-import net.minecraft.client.model.PlayerModel;
+import net.minecraft.client.model.player.PlayerModel;
 import net.minecraft.client.model.geom.ModelPart;
 
 public record SmanimBoneOp(String bone, String channel, char op, SmanimExpr expr) {

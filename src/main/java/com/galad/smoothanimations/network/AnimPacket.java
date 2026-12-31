@@ -4,7 +4,7 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 
 import java.util.Optional;
 import java.util.UUID;
@@ -19,7 +19,7 @@ public record AnimPacket(
 ) implements CustomPacketPayload {
 
     public static final Type<AnimPacket> TYPE = new Type<>(
-            ResourceLocation.fromNamespaceAndPath("smoothanimations", "play_anim")
+            Identifier.fromNamespaceAndPath("smoothanimations", "play_anim")
     );
 
     public static final StreamCodec<FriendlyByteBuf, AnimPacket> STREAM_CODEC =

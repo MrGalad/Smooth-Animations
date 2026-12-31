@@ -3,7 +3,7 @@ package com.galad.smoothanimations.anim;
 import com.galad.smoothanimations.SmoothAnimations;
 import com.galad.smoothanimations.smanim.SmanimParser;
 import com.galad.smoothanimations.smanim.SmanimScript;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.server.packs.resources.SimplePreparableReloadListener;
 import net.minecraft.util.profiling.ProfilerFiller;
@@ -34,7 +34,7 @@ public final class AnimationRegistry
                 id -> id.getPath().endsWith(".smanim"));
 
         for (var entry : resources.entrySet()) {
-            ResourceLocation resourceId = entry.getKey();
+            Identifier resourceId = entry.getKey();
             String path = resourceId.toString();
             try (InputStream input = entry.getValue().open()) {
                 String source = new String(input.readAllBytes(), StandardCharsets.UTF_8);

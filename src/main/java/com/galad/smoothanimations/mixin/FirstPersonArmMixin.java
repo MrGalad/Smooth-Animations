@@ -3,12 +3,12 @@ package com.galad.smoothanimations.mixin;
 import com.galad.smoothanimations.anim.AnimationController;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.model.PlayerModel;
+import net.minecraft.client.model.player.PlayerModel;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.player.AbstractClientPlayer;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.entity.player.AvatarRenderer;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.HumanoidArm;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -32,7 +32,7 @@ public abstract class FirstPersonArmMixin {
     @Unique private boolean smoothAnimations$leftSleeveVisible;
 
     @Inject(
-            method = "renderHand(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;ILnet/minecraft/resources/ResourceLocation;Lnet/minecraft/client/model/geom/ModelPart;Z)V",
+            method = "renderHand(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;ILnet/minecraft/resources/Identifier;Lnet/minecraft/client/model/geom/ModelPart;Z)V",
             at = @At(value = "INVOKE", target = "Lnet/minecraft/client/model/geom/ModelPart;resetPose()V", shift = At.Shift.AFTER),
             remap = false
     )
@@ -40,7 +40,7 @@ public abstract class FirstPersonArmMixin {
             PoseStack poseStack,
             SubmitNodeCollector collector,
             int packedLight,
-            ResourceLocation texture,
+            Identifier texture,
             ModelPart armPart,
             boolean sleeve,
             CallbackInfo ci
@@ -65,7 +65,7 @@ public abstract class FirstPersonArmMixin {
     }
 
     @Inject(
-            method = "renderHand(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;ILnet/minecraft/resources/ResourceLocation;Lnet/minecraft/client/model/geom/ModelPart;Z)V",
+            method = "renderHand(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;ILnet/minecraft/resources/Identifier;Lnet/minecraft/client/model/geom/ModelPart;Z)V",
             at = @At("RETURN"),
             remap = false
     )
@@ -73,7 +73,7 @@ public abstract class FirstPersonArmMixin {
             PoseStack poseStack,
             SubmitNodeCollector collector,
             int packedLight,
-            ResourceLocation texture,
+            Identifier texture,
             ModelPart armPart,
             boolean sleeve,
             CallbackInfo ci

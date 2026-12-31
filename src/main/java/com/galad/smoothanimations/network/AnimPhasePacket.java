@@ -3,7 +3,7 @@ package com.galad.smoothanimations.network;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 
 import java.util.UUID;
 
@@ -12,7 +12,7 @@ public record AnimPhasePacket(UUID playerId, String phaseName) implements Custom
     private static final String ADVANCE_SENTINEL = "";
 
     public static final Type<AnimPhasePacket> TYPE = new Type<>(
-            ResourceLocation.fromNamespaceAndPath("smoothanimations", "anim_phase")
+            Identifier.fromNamespaceAndPath("smoothanimations", "anim_phase")
     );
 
     public static final StreamCodec<FriendlyByteBuf, AnimPhasePacket> STREAM_CODEC =

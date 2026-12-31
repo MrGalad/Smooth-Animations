@@ -4,14 +4,14 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 
 import java.util.UUID;
 
 public record AnimClearOverridesPacket(UUID playerId) implements CustomPacketPayload {
 
     public static final Type<AnimClearOverridesPacket> TYPE = new Type<>(
-            ResourceLocation.fromNamespaceAndPath("smoothanimations", "clear_overrides")
+            Identifier.fromNamespaceAndPath("smoothanimations", "clear_overrides")
     );
 
     public static final StreamCodec<FriendlyByteBuf, AnimClearOverridesPacket> STREAM_CODEC =

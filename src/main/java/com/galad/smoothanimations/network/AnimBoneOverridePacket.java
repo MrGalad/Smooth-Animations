@@ -3,8 +3,7 @@ package com.galad.smoothanimations.network;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
-import net.minecraft.resources.ResourceLocation;
-
+import net.minecraft.resources.Identifier;
 import java.util.UUID;
 
 public record AnimBoneOverridePacket(
@@ -16,7 +15,7 @@ public record AnimBoneOverridePacket(
 ) implements CustomPacketPayload {
 
     public static final Type<AnimBoneOverridePacket> TYPE = new Type<>(
-            ResourceLocation.fromNamespaceAndPath("smoothanimations", "bone_override")
+            Identifier.fromNamespaceAndPath("smoothanimations", "bone_override")
     );
 
     public static final StreamCodec<FriendlyByteBuf, AnimBoneOverridePacket> STREAM_CODEC =
