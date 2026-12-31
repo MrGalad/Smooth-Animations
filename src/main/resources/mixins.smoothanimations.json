@@ -8,6 +8,7 @@
     "PlayerModelMixin",
     "FirstPersonArmMixin",
     "FirstPersonCameraMixin",
+    "HumanoidArmorPoseMixin",
     "PlayerModelAccessor",
     "ModelPartAccessor"
   ],
